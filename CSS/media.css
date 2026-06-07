@@ -1,0 +1,359 @@
+/*sm*/
+@media screen and (max-width: 768px) {
+  #sidebar {
+    display: none;
+  }
+
+  #page {
+    margin-right: 0;
+    width: 100%;
+  }
+
+  #account,
+  #activity {
+    padding: 0 12px;
+  }
+
+  /* account */
+
+  #account .container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #account .all {
+    flex-flow: column;
+    justify-content: start;
+    align-items: normal;
+    margin: 1rem 0;
+    position: relative;
+    padding-bottom: 4rem;
+    width: 100%;
+  }
+
+  #account .right .online {
+    position: absolute;
+    top: 80%;
+    right: 2%;
+    width: 95%;
+    justify-content: center;
+  }
+
+  #account .right {
+    padding: 1.563rem;
+    display: flex;
+    gap: 0.938rem;
+    align-items: center;
+  }
+
+  #account .left {
+    justify-content: space-between;
+  }
+
+  #account .left .account p {
+    display: none;
+  }
+
+  #account .left .account span {
+    display: none;
+  }
+
+  #account .left .account {
+    padding: 0.3rem;
+  }
+
+  #account .left .account img {
+    margin-right: 0;
+  }
+
+  #account .left .account {
+    padding: 0.3rem;
+  }
+
+  #account .left .account img {
+    margin-right: 0;
+  }
+
+  #account .r {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  #account .r p {
+    font-size: 1.8rem;
+  }
+
+  /* activity */
+
+  #activity .container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #activity .right1,
+  #activity .right2,
+  #activity .left,
+  #activity .budget,
+  #activity .midup,
+  #activity .middown,
+  #activity .payment {
+    width: 100%;
+  }
+
+  #activity .payment .card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  #activity .payment .card-front {
+    width: 100%;
+  }
+
+  /* budget */
+
+  #activity .budget .budgets,
+  #activity .middown .budgets {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  #activity .budget .budgets .other,
+  #activity .middown .budgets .other {
+    width: 100%;
+    text-align: right;
+  }
+
+  /* table */
+
+  #activity .left {
+    overflow-x: auto;
+  }
+
+  #activity table {
+    width: 700px;
+  }
+}
+/*md*/
+@media screen and (min-width: 768px) and (max-width: 1024px) {
+  #sidebar {
+    display: block;
+    width: 10%;
+  }
+  #sidebar h2,
+  span {
+    display: none;
+  }
+  #sidebar .main {
+    padding-right: 1rem;
+  }
+  #sidebar .lists {
+    padding-right: 0.4rem;
+    padding-bottom: 0.5rem;
+  }
+  #sidebar .lists .one {
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #sidebar .lists .list {
+    width: 1.5rem;
+    height: 1.5rem;
+    padding: 1.3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  #sidebar .part .process {
+    margin-top: 0rem;
+  }
+  #sidebar .part .process .list {
+    margin-right: 0.4rem;
+    margin-bottom: 0.5rem;
+    width: fit-content;
+    height: 4rem;
+  }
+
+  #account span,
+  #activity span {
+    display: block;
+  }
+
+  /******account top******/
+  #page {
+    margin-right: 12%;
+  }
+
+  #account .all {
+    width: 100%;
+    margin-bottom: 0;
+  }
+
+  #account .right .name span {
+    display: block;
+  }
+  #account .right .online span {
+    display: block;
+  }
+  #account .left .account p,
+  #account .left .account span {
+    display: block;
+  }
+
+  /******account btm*******/
+  #account .container {
+    width: 95%;
+  }
+
+  #account .r {
+    width: 95%;
+  }
+
+  #account .r p {
+    font-size: 1.8rem;
+  }
+
+  #account .r span {
+    display: inline-block;
+  }
+
+  #account,
+  #activity {
+    padding: 0 12px;
+  }
+
+  #account .r {
+    width: 100%;
+    padding: 1.5rem;
+  }
+
+  #account .r p {
+    font-size: 1.8rem;
+  }
+
+  #activity .container {
+    display: grid;
+    grid-row: auto;
+    grid-template-columns: repeat(12, 1fr);
+    grid-template-areas:
+      "mid-up mid-up mid-up mid-up mid-up mid-up right1 right1 right1 right1 right1 right1"
+      "left left left left left left left left left left left left"
+      "right2 right2 right2 right2 right2 right2 mid-down mid-down mid-down mid-down mid-down mid-down"
+      "budget budget budget budget budget budget  payment payment payment payment payment payment";
+    gap: 1.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  #activity .right1,
+  #activity .right2,
+  #activity .budget,
+  #activity .midup,
+  #activity .middown,
+  #activity .payment {
+    grid-column: span 6;
+  }
+
+  #activity .left {
+    grid-column: span 12;
+  }
+
+  #activity .budget .budgets {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #activity .budget .budgets .other {
+    align-self: flex-end;
+    width: fit-content;
+    text-align: left;
+    position: absolute;
+  }
+
+  #activity .budget .budgets .other span.shade {
+    padding: 0.2rem;
+    width: fit-content;
+  }
+
+  #activity .middown .budgets {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #activity .middown .budgets .other {
+    align-self: flex-end;
+  }
+
+  #activity .payment {
+    height: max-content;
+  }
+
+  #activity .payment .card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  #activity .payment .card-front {
+    width: 100%;
+    max-width: 420px;
+  }
+
+  #activity table {
+    width: 100%;
+    min-width: 700px;
+  }
+}
+/*lg*/
+@media screen and (min-width: 1024px) {
+  
+  #activity .budget .budgets {
+    flex-direction: column;
+    gap: 1rem;
+  }
+
+  #activity .budget .budgets .other {
+    align-self: flex-end;
+    width: fit-content;
+    text-align: left;
+    position: absolute;
+  }
+
+  #activity .budget .budgets .other span.shade {
+    padding: 0.2rem;
+    width: fit-content;
+  }
+
+  #activity .middown .budgets {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  #activity .middown .budgets .other {
+    align-self: flex-end;
+  }
+
+  #activity .budget .budgets .other p {
+    margin-left: 0;
+  }
+
+
+  #activity .payment .card {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  #activity .payment .card-front {
+    width: 100%;
+    max-width: 420px;
+  }
+}
+/*xl*/
+@media screen and (min-width: 1280px) {
+}
